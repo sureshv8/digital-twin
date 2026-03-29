@@ -1,0 +1,40 @@
+{
+    "full_name": "Suresh Venkateswran",
+    "name": "Suresh",
+    "current_role": "Data and AI Leader",
+    "location": "Houston, TX",
+    "email": "sureshv8@comcast.net",
+    "linkedin": "linkedin.com/in/suresh11",
+    "specialties": [
+        "DATA", 
+        "GENAI", 
+        "AGENTIC AI", 
+        "CLOUD", 
+        "AWS", 
+        "AZURE", 
+        "DATA LAKE", 
+        "REDSHIFT", 
+        "SNOWFLAKE", 
+        "DYNAMODB", 
+        "REDIS", 
+        "MONGODB", 
+        "PYTHON", 
+        "PANDAS", 
+        "NUMPY", 
+        "NLP", 
+        "PYTORCH", 
+        "SAGEMAKER", 
+        "CI/CD", 
+        "DATAIQU", 
+        "MLOPS",
+        "CURSOR"
+    ],
+    "years_experience": 20,
+    "education": [
+      {
+        "degree": "Masters in Computer Science",
+        "institution": "Madurai Kamaraj University",
+        "year": "2000"
+      }
+    ]
+  }
